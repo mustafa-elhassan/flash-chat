@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "136033241311",
+    "project_id": "flash-chat-flutter-5aa73",
+    "storage_bucket": "flash-chat-flutter-5aa73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136033241311:android:fdfd8786a9a54b53d1416a",
+        "android_client_info": {
+          "package_name": "com.Amro.flash_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIttC9LPsMemAq7LtPYeatS2lhh22tS-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
